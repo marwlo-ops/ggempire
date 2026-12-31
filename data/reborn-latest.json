@@ -4,38 +4,38 @@
   "server": "EmpirefourkingdomsExGG2_3",
   "aid": 115,
   "alliance_name": "- ReBorN -",
-  "fetched_at": "2026-12-30T22:54:20.249614+00:00",
+  "fetched_at": "2026-12-31T03:27:21.424156+00:00",
   "player_count": 65,
-  "total_might": 5228192904,
+  "total_might": 5229244379,
   "prev_players": {
     "273782": {
       "name": "Dark_Imperator",
       "honor": 1016,
-      "might": 363404659,
-      "loot_current": 37577635
+      "might": 364321309,
+      "loot_current": 37694972
     },
     "271439": {
       "name": "Gerg",
       "honor": 1363,
-      "might": 281394016,
+      "might": 282216433,
       "loot_current": 550599326
     },
     "983615": {
       "name": "Raven333",
       "honor": 1580,
-      "might": 254044604,
+      "might": 254059794,
       "loot_current": 3492237
     },
     "145184": {
       "name": "Aldo Raine",
       "honor": 1025,
-      "might": 253636443,
+      "might": 253657266,
       "loot_current": 1983234
     },
     "315695": {
       "name": "SzakoPL",
       "honor": 2096,
-      "might": 233966966,
+      "might": 234314159,
       "loot_current": 193496961
     },
     "1718275": {
@@ -46,26 +46,26 @@
     },
     "173914": {
       "name": "IllegalBlonde",
-      "honor": 1728,
+      "honor": 1751,
       "might": 227587499,
       "loot_current": 169100418
     },
     "1774409": {
       "name": "Nathalie93",
       "honor": 245,
-      "might": 213101120,
+      "might": 213108128,
       "loot_current": 9195876
     },
     "1255555": {
       "name": "KAZELOT",
       "honor": 1230,
-      "might": 172414053,
+      "might": 172420893,
       "loot_current": 81424967
     },
     "1834428": {
       "name": "Wojtas2137",
       "honor": 1237,
-      "might": 158991601,
+      "might": 159074135,
       "loot_current": 45406256
     },
     "30359": {
@@ -77,7 +77,7 @@
     "173692": {
       "name": "luki",
       "honor": 865,
-      "might": 127264830,
+      "might": 127274831,
       "loot_current": 20853979
     },
     "1598120": {
@@ -89,19 +89,19 @@
     "888925": {
       "name": "gwid",
       "honor": 1648,
-      "might": 121767437,
-      "loot_current": 3472127
+      "might": 121769549,
+      "loot_current": 3367963
     },
     "1679328": {
       "name": "Sopelo",
       "honor": 1244,
-      "might": 118588032,
+      "might": 118601166,
       "loot_current": 18234134
     },
     "1417454": {
       "name": "Bolesław chrobr",
       "honor": 1148,
-      "might": 113058496,
+      "might": 113057496,
       "loot_current": 385504390
     },
     "340001": {
@@ -125,25 +125,25 @@
     "1197230": {
       "name": "kappa123",
       "honor": 1225,
-      "might": 96621869,
+      "might": 96656253,
       "loot_current": 311547589
     },
     "140466": {
       "name": "DZIERZAN",
       "honor": 618,
-      "might": 96527549,
+      "might": 96549653,
       "loot_current": 9245464
     },
     "1295460": {
       "name": "VanKord 2.0",
-      "honor": 1575,
-      "might": 88939711,
-      "loot_current": 38723529
+      "honor": 1459,
+      "might": 88870474,
+      "loot_current": 38935403
     },
     "1270327": {
       "name": "maksik",
       "honor": 1082,
-      "might": 84231913,
+      "might": 84237594,
       "loot_current": 2472812
     },
     "1848844": {
@@ -161,32 +161,32 @@
     "638767": {
       "name": "Wykidajło",
       "honor": 801,
-      "might": 69339243,
-      "loot_current": 1604071
+      "might": 66589656,
+      "loot_current": 1571990
     },
     "1834928": {
       "name": "-Izud-Jacek-",
       "honor": 1032,
-      "might": 64491486,
+      "might": 64495326,
       "loot_current": 8848340
     },
     "1847009": {
       "name": "Włóczykij",
       "honor": 1569,
-      "might": 61192999,
+      "might": 61211610,
       "loot_current": 179808538
     },
     "854121": {
       "name": "Grzegorz1247",
       "honor": 1775,
-      "might": 59472746,
+      "might": 59479946,
       "loot_current": 3057501
     },
     "1109550": {
       "name": "PREZES785",
       "honor": 753,
-      "might": 58867666,
-      "loot_current": 10197609
+      "might": 58893566,
+      "loot_current": 9585752
     },
     "222651": {
       "name": "botrop",
@@ -197,7 +197,7 @@
     "60811": {
       "name": "jarek 31",
       "honor": 2071,
-      "might": 57495212,
+      "might": 57510668,
       "loot_current": 9913413
     },
     "1936378": {
@@ -206,34 +206,34 @@
       "might": 55395621,
       "loot_current": 101328541
     },
-    "535240": {
-      "name": "Placek78",
-      "honor": 1639,
-      "might": 53446800,
-      "loot_current": 144964704
-    },
     "1845163": {
       "name": "qvinek",
       "honor": 1050,
       "might": 52732320,
       "loot_current": 80193282
     },
+    "535240": {
+      "name": "Placek78",
+      "honor": 1852,
+      "might": 52081447,
+      "loot_current": 150889867
+    },
     "1878344": {
       "name": "-BLACK REAPER-",
       "honor": 1019,
-      "might": 47618738,
+      "might": 47623992,
       "loot_current": 15079421
     },
     "1153991": {
       "name": "N0R",
       "honor": 1104,
-      "might": 46043065,
-      "loot_current": 2652957
+      "might": 46058190,
+      "loot_current": 2547900
     },
     "1783375": {
       "name": "FIGA",
       "honor": 950,
-      "might": 42651965,
+      "might": 42651767,
       "loot_current": 388391
     },
     "1751146": {
@@ -245,7 +245,7 @@
     "1870884": {
       "name": "EwaKropka",
       "honor": 1049,
-      "might": 38139530,
+      "might": 38714219,
       "loot_current": 9068169
     },
     "1331978": {
@@ -256,38 +256,38 @@
     },
     "1806100": {
       "name": "kiler171",
-      "honor": 1460,
-      "might": 36763507,
-      "loot_current": 213660294
+      "honor": 1414,
+      "might": 36751986,
+      "loot_current": 229607819
     },
     "26911": {
       "name": "Vortex",
       "honor": 1811,
-      "might": 36013019,
+      "might": 36048851,
       "loot_current": 556402548
     },
     "1957380": {
       "name": "kacpex",
       "honor": 763,
       "might": 32038181,
-      "loot_current": 7788773
+      "loot_current": 7477222
     },
     "1170944": {
       "name": "hrabia Piotr",
       "honor": 1633,
-      "might": 30294432,
-      "loot_current": 274906631
+      "might": 30289213,
+      "loot_current": 275047582
     },
     "230756": {
       "name": "Piotus",
       "honor": 1219,
-      "might": 26356556,
+      "might": 26397776,
       "loot_current": 613821795
     },
     "1836535": {
       "name": "Bawid",
       "honor": 681,
-      "might": 23461089,
+      "might": 23446571,
       "loot_current": 3162089
     },
     "1230550": {
@@ -311,7 +311,7 @@
     "1772369": {
       "name": "radziollo",
       "honor": 964,
-      "might": 20379352,
+      "might": 20380133,
       "loot_current": 216543436
     },
     "342866": {
@@ -329,32 +329,32 @@
     "1956444": {
       "name": "Ardente Visus",
       "honor": 1027,
-      "might": 15931488,
-      "loot_current": 411891796
+      "might": 15910080,
+      "loot_current": 412174832
     },
     "1951415": {
       "name": "Łobuz Śmiały",
       "honor": 653,
-      "might": 13058093,
+      "might": 13081835,
       "loot_current": 8497569
     },
     "1856395": {
       "name": "VERIKAS",
       "honor": 795,
-      "might": 12560304,
+      "might": 12634208,
       "loot_current": 2576326
     },
     "1950953": {
       "name": "oj Pawel",
       "honor": 1004,
-      "might": 10900391,
+      "might": 10912678,
       "loot_current": 46134238
     },
     "1798301": {
       "name": "Urbo",
-      "honor": 1016,
-      "might": 9069929,
-      "loot_current": 31958314
+      "honor": 941,
+      "might": 9075559,
+      "loot_current": 31987451
     },
     "1957599": {
       "name": "Enzo.",
@@ -365,31 +365,31 @@
     "1813640": {
       "name": "Yendra",
       "honor": 898,
-      "might": 7491713,
+      "might": 7508967,
       "loot_current": 9296609
     },
     "1915987": {
       "name": "Ciuciek1984",
       "honor": 789,
-      "might": 6731812,
+      "might": 6674746,
       "loot_current": 235723548
     },
     "1504951": {
       "name": "aniol21",
       "honor": 1175,
-      "might": 5654188,
-      "loot_current": 137222941
+      "might": 5557519,
+      "loot_current": 173503413
     },
     "1382313": {
       "name": "Holmes",
       "honor": 1476,
-      "might": 2931347,
+      "might": 2931389,
       "loot_current": 123097937
     },
     "278552": {
       "name": "kubala",
       "honor": 957,
-      "might": 1185989,
+      "might": 1186109,
       "loot_current": 50877477
     },
     "1888365": {
@@ -404,36 +404,36 @@
       "oid": "273782",
       "name": "Dark_Imperator",
       "honor": 1016,
-      "might": 364321309,
-      "loot_current": 37694972
+      "might": 365041279,
+      "loot_current": 34302425
     },
     "271439": {
       "oid": "271439",
       "name": "Gerg",
       "honor": 1363,
-      "might": 282216433,
+      "might": 282208177,
       "loot_current": 550599326
     },
     "983615": {
       "oid": "983615",
       "name": "Raven333",
       "honor": 1580,
-      "might": 254059794,
-      "loot_current": 3492237
+      "might": 254095065,
+      "loot_current": 3387470
     },
     "145184": {
       "oid": "145184",
       "name": "Aldo Raine",
       "honor": 1025,
-      "might": 253657266,
-      "loot_current": 1983234
+      "might": 253661166,
+      "loot_current": 1943569
     },
     "315695": {
       "oid": "315695",
       "name": "SzakoPL",
       "honor": 2096,
-      "might": 234314159,
-      "loot_current": 193496961
+      "might": 234006416,
+      "loot_current": 174147265
     },
     "1718275": {
       "oid": "1718275",
@@ -447,27 +447,27 @@
       "name": "IllegalBlonde",
       "honor": 1751,
       "might": 227587499,
-      "loot_current": 169100418
+      "loot_current": 152190376
     },
     "1774409": {
       "oid": "1774409",
       "name": "Nathalie93",
       "honor": 245,
-      "might": 213108128,
+      "might": 213112928,
       "loot_current": 9195876
     },
     "1255555": {
       "oid": "1255555",
       "name": "KAZELOT",
       "honor": 1230,
-      "might": 172420893,
-      "loot_current": 81424967
+      "might": 172433763,
+      "loot_current": 73282470
     },
     "1834428": {
       "oid": "1834428",
       "name": "Wojtas2137",
       "honor": 1237,
-      "might": 159074135,
+      "might": 159079811,
       "loot_current": 45406256
     },
     "30359": {
@@ -481,7 +481,7 @@
       "oid": "173692",
       "name": "luki",
       "honor": 865,
-      "might": 127274831,
+      "might": 127279031,
       "loot_current": 20853979
     },
     "1598120": {
@@ -495,7 +495,7 @@
       "oid": "888925",
       "name": "gwid",
       "honor": 1648,
-      "might": 121769549,
+      "might": 121775291,
       "loot_current": 3367963
     },
     "1679328": {
@@ -530,43 +530,43 @@
       "oid": "53340",
       "name": "szaft",
       "honor": 1312,
-      "might": 102538370,
+      "might": 102519303,
       "loot_current": 7044048
     },
     "1197230": {
       "oid": "1197230",
       "name": "kappa123",
       "honor": 1225,
-      "might": 96656253,
-      "loot_current": 311547589
+      "might": 96664987,
+      "loot_current": 280392830
     },
     "140466": {
       "oid": "140466",
       "name": "DZIERZAN",
       "honor": 618,
-      "might": 96549653,
+      "might": 96553679,
       "loot_current": 9245464
     },
     "1295460": {
       "oid": "1295460",
       "name": "VanKord 2.0",
       "honor": 1459,
-      "might": 88870474,
-      "loot_current": 38935403
+      "might": 88907550,
+      "loot_current": 35142305
     },
     "1270327": {
       "oid": "1270327",
       "name": "maksik",
       "honor": 1082,
-      "might": 84237594,
-      "loot_current": 2472812
+      "might": 84296796,
+      "loot_current": 2423356
     },
     "1848844": {
       "oid": "1848844",
       "name": "grzes83",
       "honor": 1845,
-      "might": 82579328,
-      "loot_current": 18636990
+      "might": 82814828,
+      "loot_current": 17146031
     },
     "642004": {
       "oid": "642004",
@@ -579,35 +579,35 @@
       "oid": "638767",
       "name": "Wykidajło",
       "honor": 801,
-      "might": 66589656,
+      "might": 66596388,
       "loot_current": 1571990
     },
     "1834928": {
       "oid": "1834928",
       "name": "-Izud-Jacek-",
       "honor": 1032,
-      "might": 64495326,
-      "loot_current": 8848340
+      "might": 64551172,
+      "loot_current": 8405923
     },
     "1847009": {
       "oid": "1847009",
       "name": "Włóczykij",
       "honor": 1569,
-      "might": 61211610,
-      "loot_current": 179808538
+      "might": 61220984,
+      "loot_current": 161827684
     },
     "854121": {
       "oid": "854121",
       "name": "Grzegorz1247",
       "honor": 1775,
-      "might": 59479946,
+      "might": 59485826,
       "loot_current": 3057501
     },
     "1109550": {
       "oid": "1109550",
       "name": "PREZES785",
       "honor": 753,
-      "might": 58893566,
+      "might": 58903286,
       "loot_current": 9585752
     },
     "222651": {
@@ -621,7 +621,7 @@
       "oid": "60811",
       "name": "jarek 31",
       "honor": 2071,
-      "might": 57510668,
+      "might": 57514748,
       "loot_current": 9913413
     },
     "1936378": {
@@ -642,15 +642,15 @@
       "oid": "535240",
       "name": "Placek78",
       "honor": 1852,
-      "might": 52081447,
-      "loot_current": 150889867
+      "might": 52063930,
+      "loot_current": 135800880
     },
     "1878344": {
       "oid": "1878344",
       "name": "-BLACK REAPER-",
       "honor": 1019,
-      "might": 47623992,
-      "loot_current": 15079421
+      "might": 47616438,
+      "loot_current": 14023862
     },
     "1153991": {
       "oid": "1153991",
@@ -671,7 +671,7 @@
       "name": "Tottenham 1882",
       "honor": 1360,
       "might": 40583136,
-      "loot_current": 2019100
+      "loot_current": 1978718
     },
     "1870884": {
       "oid": "1870884",
@@ -691,14 +691,14 @@
       "oid": "1806100",
       "name": "kiler171",
       "honor": 1414,
-      "might": 36751986,
-      "loot_current": 229607819
+      "might": 36758424,
+      "loot_current": 206647037
     },
     "26911": {
       "oid": "26911",
       "name": "Vortex",
       "honor": 1811,
-      "might": 36048851,
+      "might": 36044371,
       "loot_current": 556402548
     },
     "1957380": {
@@ -711,23 +711,23 @@
     "1170944": {
       "oid": "1170944",
       "name": "hrabia Piotr",
-      "honor": 1633,
-      "might": 30289213,
-      "loot_current": 275047582
+      "honor": 1839,
+      "might": 30304031,
+      "loot_current": 247543687
     },
     "230756": {
       "oid": "230756",
       "name": "Piotus",
       "honor": 1219,
-      "might": 26397776,
+      "might": 26410736,
       "loot_current": 613821795
     },
     "1836535": {
       "oid": "1836535",
       "name": "Bawid",
       "honor": 681,
-      "might": 23446571,
-      "loot_current": 3162089
+      "might": 23454534,
+      "loot_current": 3067226
     },
     "1230550": {
       "oid": "1230550",
@@ -754,8 +754,8 @@
       "oid": "1772369",
       "name": "radziollo",
       "honor": 964,
-      "might": 20380133,
-      "loot_current": 216543436
+      "might": 20394114,
+      "loot_current": 194889092
     },
     "342866": {
       "oid": "342866",
@@ -768,29 +768,29 @@
       "oid": "511724",
       "name": "Monik...",
       "honor": 1115,
-      "might": 16584413,
-      "loot_current": 7129626
+      "might": 16699703,
+      "loot_current": 6773145
     },
     "1956444": {
       "oid": "1956444",
       "name": "Ardente Visus",
       "honor": 1027,
-      "might": 15910080,
-      "loot_current": 412174832
+      "might": 15907230,
+      "loot_current": 370957349
     },
     "1951415": {
       "oid": "1951415",
       "name": "Łobuz Śmiały",
       "honor": 653,
-      "might": 13081835,
+      "might": 13083395,
       "loot_current": 8497569
     },
     "1856395": {
       "oid": "1856395",
       "name": "VERIKAS",
       "honor": 795,
-      "might": 12634208,
-      "loot_current": 2576326
+      "might": 12649558,
+      "loot_current": 2524799
     },
     "1950953": {
       "oid": "1950953",
@@ -803,8 +803,8 @@
       "oid": "1798301",
       "name": "Urbo",
       "honor": 941,
-      "might": 9075559,
-      "loot_current": 31987451
+      "might": 9086179,
+      "loot_current": 29108580
     },
     "1957599": {
       "oid": "1957599",
@@ -817,29 +817,29 @@
       "oid": "1813640",
       "name": "Yendra",
       "honor": 898,
-      "might": 7508967,
+      "might": 7510023,
       "loot_current": 9296609
     },
     "1915987": {
       "oid": "1915987",
       "name": "Ciuciek1984",
       "honor": 789,
-      "might": 6674746,
-      "loot_current": 235723548
+      "might": 6662382,
+      "loot_current": 212151193
     },
     "1504951": {
       "oid": "1504951",
       "name": "aniol21",
       "honor": 1175,
-      "might": 5557519,
+      "might": 5557739,
       "loot_current": 173503413
     },
     "1382313": {
       "oid": "1382313",
       "name": "Holmes",
       "honor": 1476,
-      "might": 2931389,
-      "loot_current": 123097937
+      "might": 2933840,
+      "loot_current": 110799657
     },
     "278552": {
       "oid": "278552",
@@ -861,36 +861,36 @@
       "oid": "273782",
       "name": "Dark_Imperator",
       "honor": 1016,
-      "might": 364321309,
-      "loot_current": 37694972
+      "might": 365041279,
+      "loot_current": 34302425
     },
     {
       "oid": "271439",
       "name": "Gerg",
       "honor": 1363,
-      "might": 282216433,
+      "might": 282208177,
       "loot_current": 550599326
     },
     {
       "oid": "983615",
       "name": "Raven333",
       "honor": 1580,
-      "might": 254059794,
-      "loot_current": 3492237
+      "might": 254095065,
+      "loot_current": 3387470
     },
     {
       "oid": "145184",
       "name": "Aldo Raine",
       "honor": 1025,
-      "might": 253657266,
-      "loot_current": 1983234
+      "might": 253661166,
+      "loot_current": 1943569
     },
     {
       "oid": "315695",
       "name": "SzakoPL",
       "honor": 2096,
-      "might": 234314159,
-      "loot_current": 193496961
+      "might": 234006416,
+      "loot_current": 174147265
     },
     {
       "oid": "1718275",
@@ -904,27 +904,27 @@
       "name": "IllegalBlonde",
       "honor": 1751,
       "might": 227587499,
-      "loot_current": 169100418
+      "loot_current": 152190376
     },
     {
       "oid": "1774409",
       "name": "Nathalie93",
       "honor": 245,
-      "might": 213108128,
+      "might": 213112928,
       "loot_current": 9195876
     },
     {
       "oid": "1255555",
       "name": "KAZELOT",
       "honor": 1230,
-      "might": 172420893,
-      "loot_current": 81424967
+      "might": 172433763,
+      "loot_current": 73282470
     },
     {
       "oid": "1834428",
       "name": "Wojtas2137",
       "honor": 1237,
-      "might": 159074135,
+      "might": 159079811,
       "loot_current": 45406256
     },
     {
@@ -938,7 +938,7 @@
       "oid": "173692",
       "name": "luki",
       "honor": 865,
-      "might": 127274831,
+      "might": 127279031,
       "loot_current": 20853979
     },
     {
@@ -952,7 +952,7 @@
       "oid": "888925",
       "name": "gwid",
       "honor": 1648,
-      "might": 121769549,
+      "might": 121775291,
       "loot_current": 3367963
     },
     {
@@ -987,43 +987,43 @@
       "oid": "53340",
       "name": "szaft",
       "honor": 1312,
-      "might": 102538370,
+      "might": 102519303,
       "loot_current": 7044048
     },
     {
       "oid": "1197230",
       "name": "kappa123",
       "honor": 1225,
-      "might": 96656253,
-      "loot_current": 311547589
+      "might": 96664987,
+      "loot_current": 280392830
     },
     {
       "oid": "140466",
       "name": "DZIERZAN",
       "honor": 618,
-      "might": 96549653,
+      "might": 96553679,
       "loot_current": 9245464
     },
     {
       "oid": "1295460",
       "name": "VanKord 2.0",
       "honor": 1459,
-      "might": 88870474,
-      "loot_current": 38935403
+      "might": 88907550,
+      "loot_current": 35142305
     },
     {
       "oid": "1270327",
       "name": "maksik",
       "honor": 1082,
-      "might": 84237594,
-      "loot_current": 2472812
+      "might": 84296796,
+      "loot_current": 2423356
     },
     {
       "oid": "1848844",
       "name": "grzes83",
       "honor": 1845,
-      "might": 82579328,
-      "loot_current": 18636990
+      "might": 82814828,
+      "loot_current": 17146031
     },
     {
       "oid": "642004",
@@ -1036,35 +1036,35 @@
       "oid": "638767",
       "name": "Wykidajło",
       "honor": 801,
-      "might": 66589656,
+      "might": 66596388,
       "loot_current": 1571990
     },
     {
       "oid": "1834928",
       "name": "-Izud-Jacek-",
       "honor": 1032,
-      "might": 64495326,
-      "loot_current": 8848340
+      "might": 64551172,
+      "loot_current": 8405923
     },
     {
       "oid": "1847009",
       "name": "Włóczykij",
       "honor": 1569,
-      "might": 61211610,
-      "loot_current": 179808538
+      "might": 61220984,
+      "loot_current": 161827684
     },
     {
       "oid": "854121",
       "name": "Grzegorz1247",
       "honor": 1775,
-      "might": 59479946,
+      "might": 59485826,
       "loot_current": 3057501
     },
     {
       "oid": "1109550",
       "name": "PREZES785",
       "honor": 753,
-      "might": 58893566,
+      "might": 58903286,
       "loot_current": 9585752
     },
     {
@@ -1078,7 +1078,7 @@
       "oid": "60811",
       "name": "jarek 31",
       "honor": 2071,
-      "might": 57510668,
+      "might": 57514748,
       "loot_current": 9913413
     },
     {
@@ -1099,15 +1099,15 @@
       "oid": "535240",
       "name": "Placek78",
       "honor": 1852,
-      "might": 52081447,
-      "loot_current": 150889867
+      "might": 52063930,
+      "loot_current": 135800880
     },
     {
       "oid": "1878344",
       "name": "-BLACK REAPER-",
       "honor": 1019,
-      "might": 47623992,
-      "loot_current": 15079421
+      "might": 47616438,
+      "loot_current": 14023862
     },
     {
       "oid": "1153991",
@@ -1128,7 +1128,7 @@
       "name": "Tottenham 1882",
       "honor": 1360,
       "might": 40583136,
-      "loot_current": 2019100
+      "loot_current": 1978718
     },
     {
       "oid": "1870884",
@@ -1148,14 +1148,14 @@
       "oid": "1806100",
       "name": "kiler171",
       "honor": 1414,
-      "might": 36751986,
-      "loot_current": 229607819
+      "might": 36758424,
+      "loot_current": 206647037
     },
     {
       "oid": "26911",
       "name": "Vortex",
       "honor": 1811,
-      "might": 36048851,
+      "might": 36044371,
       "loot_current": 556402548
     },
     {
@@ -1168,23 +1168,23 @@
     {
       "oid": "1170944",
       "name": "hrabia Piotr",
-      "honor": 1633,
-      "might": 30289213,
-      "loot_current": 275047582
+      "honor": 1839,
+      "might": 30304031,
+      "loot_current": 247543687
     },
     {
       "oid": "230756",
       "name": "Piotus",
       "honor": 1219,
-      "might": 26397776,
+      "might": 26410736,
       "loot_current": 613821795
     },
     {
       "oid": "1836535",
       "name": "Bawid",
       "honor": 681,
-      "might": 23446571,
-      "loot_current": 3162089
+      "might": 23454534,
+      "loot_current": 3067226
     },
     {
       "oid": "1230550",
@@ -1211,8 +1211,8 @@
       "oid": "1772369",
       "name": "radziollo",
       "honor": 964,
-      "might": 20380133,
-      "loot_current": 216543436
+      "might": 20394114,
+      "loot_current": 194889092
     },
     {
       "oid": "342866",
@@ -1225,29 +1225,29 @@
       "oid": "511724",
       "name": "Monik...",
       "honor": 1115,
-      "might": 16584413,
-      "loot_current": 7129626
+      "might": 16699703,
+      "loot_current": 6773145
     },
     {
       "oid": "1956444",
       "name": "Ardente Visus",
       "honor": 1027,
-      "might": 15910080,
-      "loot_current": 412174832
+      "might": 15907230,
+      "loot_current": 370957349
     },
     {
       "oid": "1951415",
       "name": "Łobuz Śmiały",
       "honor": 653,
-      "might": 13081835,
+      "might": 13083395,
       "loot_current": 8497569
     },
     {
       "oid": "1856395",
       "name": "VERIKAS",
       "honor": 795,
-      "might": 12634208,
-      "loot_current": 2576326
+      "might": 12649558,
+      "loot_current": 2524799
     },
     {
       "oid": "1950953",
@@ -1260,8 +1260,8 @@
       "oid": "1798301",
       "name": "Urbo",
       "honor": 941,
-      "might": 9075559,
-      "loot_current": 31987451
+      "might": 9086179,
+      "loot_current": 29108580
     },
     {
       "oid": "1957599",
@@ -1274,29 +1274,29 @@
       "oid": "1813640",
       "name": "Yendra",
       "honor": 898,
-      "might": 7508967,
+      "might": 7510023,
       "loot_current": 9296609
     },
     {
       "oid": "1915987",
       "name": "Ciuciek1984",
       "honor": 789,
-      "might": 6674746,
-      "loot_current": 235723548
+      "might": 6662382,
+      "loot_current": 212151193
     },
     {
       "oid": "1504951",
       "name": "aniol21",
       "honor": 1175,
-      "might": 5557519,
+      "might": 5557739,
       "loot_current": 173503413
     },
     {
       "oid": "1382313",
       "name": "Holmes",
       "honor": 1476,
-      "might": 2931389,
-      "loot_current": 123097937
+      "might": 2933840,
+      "loot_current": 110799657
     },
     {
       "oid": "278552",
